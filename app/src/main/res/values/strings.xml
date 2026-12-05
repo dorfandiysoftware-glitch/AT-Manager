@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">MP Manager</string>
+    <string name="app_name" translatable="false">AT Manager</string>
     <string name="success_saved">File saved successfully to %s</string>
     <string name="enable_logs" >Save logs</string>
     <string name="xposed_patcher_lite_title">LSPatch</string>
@@ -897,6 +897,7 @@ Layout Inspector
     <string name="su_command">Root (su) command · blank = auto (su)</string>
     <string name="appearance">Appearance</string>
     <string name="pane_highlight_style">Active pane highlight</string>
+    <string name="single_pane_mode">Single pane mode (one panel; Copy/Move paste in the same panel)</string>
     <string name="pane_highlight_animate">Animate pane highlight</string>
     <string name="app_font">Font</string>
     <string name="font_pick">Pick font</string>

@@ -1415,6 +1415,7 @@ public class MainActivity extends BaseActivity implements PaneNavigationControll
             }
             return false;
         });
+        applySinglePane();
 
         // Listener wiring must run on the main thread (was a WrongThread
         // violation inside new Thread). Registration is cheap: dialog/menu
@@ -4462,6 +4463,25 @@ public class MainActivity extends BaseActivity implements PaneNavigationControll
     /** Rebuilds the configurable primary bottom bar from preferences. */
     public void refreshBottomBar() {
         if (bottomBarBinder != null) bottomBarBinder.bind();
+    }
+
+    public static final String PREF_SINGLE_PANE = "single_pane_mode";
+
+    /** AT Manager: одна панель за замовчуванням; друга вмикається в налаштуваннях. */
+    public boolean isSinglePane() {
+        return PreferenceManager.getDefaultSharedPreferences(this).getBoolean(PREF_SINGLE_PANE, true);
+    }
+
+    /** Ховає другу панель і роздільник у режимі однієї панелі (і повертає їх назад). */
+    public void applySinglePane() {
+        boolean single = isSinglePane();
+        View p2 = findViewById(R.id.swipeRefreshPane2);
+        View div = findViewById(R.id.panesDivider);
+        if (p2 != null) p2.setVisibility(single ? View.GONE : View.VISIBLE);
+        if (div != null) div.setVisibility(single ? View.GONE : View.VISIBLE);
+        if (single && lastPaneSelected != 1) setCurrentPane(1);
+        View row = findViewById(R.id.panesRow);
+        if (row != null) row.requestLayout();
     }
 
     /** Re-applies the active-pane highlight style after it changes in Settings. */

@@ -1497,20 +1497,34 @@ final View.OnClickListener originalClickListener;
                 default:
                     switch (actionId) {
                         case FileMenuOrder.COPY:
+                        case FileMenuOrder.MOVE:
+                            if (context.isSinglePane() && !isInZip) {
+                                List<Object> picked = new ArrayList<>();
+                                if (multi) {
+                                    for (int f : selectedPositions) {
+                                        if (f >= 0 && f < values.length && values[f] instanceof File) picked.add(values[f]);
+                                    }
+                                } else if (file != null) picked.add(file);
+                                if (!picked.isEmpty()) {
+                                    context.startSamePanePaste(FileMenuOrder.MOVE.equals(actionId), picked, pane1);
+                                    break;
+                                }
+                            }
+                            if (FileMenuOrder.MOVE.equals(actionId)) {
+                                if (context.arePanesInSameFolder()) {
+                                    Extensions.showMessage(context,
+                                            context.getString(R.string.move) + ": "
+                                                    + context.getString(R.string.same_pane_move_hint));
+                                    break;
+                                }
+                                entryDialogs.showMoveDialog(finalPosition, file, entry, multi);
+                                break;
+                            }
                             if (multi) {
                                 List<Object> itemsToCopy = new ArrayList<>();
                                 for (int f : selectedPositions) itemsToCopy.add(values[f]);
                                 fileOps.copyItemsAsync(itemsToCopy);
                             } else fileOps.copyAsync(item);
-                            break;
-                        case FileMenuOrder.MOVE:
-                            if (context.arePanesInSameFolder()) {
-                                Extensions.showMessage(context,
-                                        context.getString(R.string.move) + ": "
-                                                + context.getString(R.string.same_pane_move_hint));
-                                break;
-                            }
-                            entryDialogs.showMoveDialog(finalPosition, file, entry, multi);
                             break;
                         case FileMenuOrder.RENAME:
                             entryDialogs.showRenameDialog(finalPosition, file, entry, fileName, multi);
