@@ -49,6 +49,7 @@ jobs:
             PASS="$KEYSTORE_PASS"
           else
             echo "::warning::ATM_KEYSTORE_B64 не задано: реліз підписано одноразовим ключем"
+            rm -f app/release.keystore
             PASS="$(openssl rand -hex 16)"
             keytool -genkeypair -keystore app/release.keystore -storepass "$PASS" -keypass "$PASS" \
               -alias atm -keyalg RSA -keysize 4096 -validity 36500 -dname "CN=AT Manager"
