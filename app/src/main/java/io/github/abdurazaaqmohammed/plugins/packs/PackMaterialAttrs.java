@@ -20,11 +20,11 @@ public final class PackMaterialAttrs {
     @Keep public static final int COLOR_PRIMARY =
             androidx.appcompat.R.attr.colorPrimary;
     @Keep public static final int COLOR_ERROR =
-            com.google.android.material.R.attr.colorError;
+            androidx.appcompat.R.attr.colorError;
     @Keep public static final int COLOR_OUTLINE =
             com.google.android.material.R.attr.colorOutline;
     @Keep public static final int BORDERLESS_BUTTON_STYLE =
-            com.google.android.material.R.attr.borderlessButtonStyle;
+            androidx.appcompat.R.attr.borderlessButtonStyle;
     @Keep public static final int COLOR_ON_PRIMARY_CONTAINER =
             com.google.android.material.R.attr.colorOnPrimaryContainer;
 

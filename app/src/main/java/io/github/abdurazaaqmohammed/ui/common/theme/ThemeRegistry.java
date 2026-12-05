@@ -986,7 +986,7 @@ public final class ThemeRegistry {
         attrs.put("colorPrimaryInverse", com.google.android.material.R.attr.colorPrimaryInverse);
         attrs.put("colorSurfaceDim", com.google.android.material.R.attr.colorSurfaceDim);
         attrs.put("colorSurfaceBright", com.google.android.material.R.attr.colorSurfaceBright);
-        attrs.put("colorError", com.google.android.material.R.attr.colorError);
+        attrs.put("colorError", androidx.appcompat.R.attr.colorError);
         attrs.put("colorOnError", com.google.android.material.R.attr.colorOnError);
         attrs.put("colorOutline", com.google.android.material.R.attr.colorOutline);
         attrs.put("colorOutlineVariant", com.google.android.material.R.attr.colorOutlineVariant);
