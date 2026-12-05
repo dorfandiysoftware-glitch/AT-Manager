@@ -1126,6 +1126,13 @@ public class SettingsController {
             if (host != null) host.reloadPaneHighlight();
         });
 
+        MaterialSwitch singlePaneSwitch = root.findViewById(R.id.singlePaneSwitch);
+        singlePaneSwitch.setChecked(settings.getBoolean(MainActivity.PREF_SINGLE_PANE, true));
+        singlePaneSwitch.setOnCheckedChangeListener((v, checked) -> {
+            settings.edit().putBoolean(MainActivity.PREF_SINGLE_PANE, checked).apply();
+            if (activity instanceof MainActivity) ((MainActivity) activity).applySinglePane();
+        });
+
         MaterialSwitch animateSwitch = root.findViewById(R.id.paneHighlightAnimateSwitch);
         animateSwitch.setChecked(settings.getBoolean(PaneHighlightController.ANIMATE_PREF_KEY, true));
         animateSwitch.setOnCheckedChangeListener((v, checked) -> {
