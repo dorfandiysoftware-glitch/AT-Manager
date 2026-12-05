@@ -474,7 +474,7 @@ public class WebPreviewStudioActivity extends BaseActivity {
                 };
                 h.icon.setImageResource(iconRes);
                 ImageViewCompat.setImageTintList(h.icon, ColorStateList.valueOf(
-                        MaterialColors.getColor(h.itemView, com.google.android.material.R.attr.colorPrimary, 0xFF2E7D32)));
+                        MaterialColors.getColor(h.itemView, androidx.appcompat.R.attr.colorPrimary, 0xFF2E7D32)));
             }
 
             h.title.setText(p.displayName);
@@ -488,7 +488,7 @@ public class WebPreviewStudioActivity extends BaseActivity {
             } else if (p.detectionStatus == DetectionStatus.UNSUPPORTED) {
                 h.status.setTextColor(MaterialColors.getColor(h.itemView, com.google.android.material.R.attr.colorError, 0xFFB3261E));
             } else {
-                h.status.setTextColor(MaterialColors.getColor(h.itemView, com.google.android.material.R.attr.colorPrimary, 0xFF2E7D32));
+                h.status.setTextColor(MaterialColors.getColor(h.itemView, androidx.appcompat.R.attr.colorPrimary, 0xFF2E7D32));
             }
 
             h.path.setText(p.originalPath != null ? p.originalPath : "");

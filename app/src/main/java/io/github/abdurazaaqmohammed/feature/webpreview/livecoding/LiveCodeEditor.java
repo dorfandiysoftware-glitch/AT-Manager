@@ -313,7 +313,7 @@ public final class LiveCodeEditor {
         WorkspaceStateManager.FileBufferState active = stateManager.getActiveBuffer();
         boolean dirty = active != null && active.dirty;
         int attr = dirty
-                ? com.google.android.material.R.attr.colorPrimary
+                ? androidx.appcompat.R.attr.colorPrimary
                 : com.google.android.material.R.attr.colorOnSurfaceVariant;
         ImageViewCompat.setImageTintList(saveBtn, ColorStateList.valueOf(resolveThemeColor(attr)));
     }

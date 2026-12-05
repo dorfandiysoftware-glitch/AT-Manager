@@ -809,7 +809,7 @@ public final class LiveCodingWorkspace {
         boolean syncOn = stateManager.isLiveSyncEnabled();
         liveSyncBtn.setSelected(syncOn);
         int syncTint = resolveThemeColor(syncOn
-                ? com.google.android.material.R.attr.colorPrimary
+                ? androidx.appcompat.R.attr.colorPrimary
                 : com.google.android.material.R.attr.colorOnSurfaceVariant);
         ImageViewCompat.setImageTintList(liveSyncIcon, ColorStateList.valueOf(syncTint));
         ImageViewCompat.setImageTintList(liveSyncDot,
@@ -821,7 +821,7 @@ public final class LiveCodingWorkspace {
         boolean trackOn = stateManager.isCodeTrackingEnabled();
         trackCodeBtn.setSelected(trackOn);
         int trackTint = resolveThemeColor(trackOn
-                ? com.google.android.material.R.attr.colorPrimary
+                ? androidx.appcompat.R.attr.colorPrimary
                 : com.google.android.material.R.attr.colorOnSurfaceVariant);
         ImageViewCompat.setImageTintList(trackCodeBtn, ColorStateList.valueOf(trackTint));
         String trackDesc = activity.getString(trackOn ? R.string.wp_lc_track_code_on : R.string.wp_lc_track_code_off);
@@ -863,7 +863,7 @@ public final class LiveCodingWorkspace {
         erudaBtn.setVisibility(View.VISIBLE);
         erudaBtn.setImageResource(active ? R.drawable.code_24px : R.drawable.ic_eruda_devtools_24);
         int attr = active
-                ? com.google.android.material.R.attr.colorPrimary
+                ? androidx.appcompat.R.attr.colorPrimary
                 : com.google.android.material.R.attr.colorOnSurface;
         int tint = MaterialColors.getColor(erudaBtn, attr, 0xFFFFFFFF);
         ImageViewCompat.setImageTintList(erudaBtn, ColorStateList.valueOf(tint));

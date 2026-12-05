@@ -122,7 +122,7 @@ object AnimatedBadgeViewHelper {
                     tint = androidx.compose.ui.graphics.Color(
                         com.google.android.material.color.MaterialColors.getColor(
                             composeView,
-                            com.google.android.material.R.attr.colorPrimary,
+                            androidx.appcompat.R.attr.colorPrimary,
                             0xFFA8C7FA.toInt()
                         )
                     ),

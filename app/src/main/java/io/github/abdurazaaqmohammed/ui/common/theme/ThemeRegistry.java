@@ -877,7 +877,7 @@ public final class ThemeRegistry {
                     int normal = attrColor(activity,
                             com.google.android.material.R.attr.colorOnSurfaceVariant);
                     int selected = attrColor(activity,
-                            com.google.android.material.R.attr.colorPrimary);
+                            androidx.appcompat.R.attr.colorPrimary);
                     tabs.setTabTextColors(normal, selected);
                     tabs.setSelectedTabIndicatorColor(selected);
                     any = true;
@@ -967,7 +967,7 @@ public final class ThemeRegistry {
 
     private static Map<String, Integer> m3Attrs() {
         Map<String, Integer> attrs = new LinkedHashMap<>();
-        attrs.put("colorPrimary", com.google.android.material.R.attr.colorPrimary);
+        attrs.put("colorPrimary", androidx.appcompat.R.attr.colorPrimary);
         attrs.put("colorOnPrimary", com.google.android.material.R.attr.colorOnPrimary);
         attrs.put("colorPrimaryContainer", com.google.android.material.R.attr.colorPrimaryContainer);
         attrs.put("colorOnPrimaryContainer", com.google.android.material.R.attr.colorOnPrimaryContainer);

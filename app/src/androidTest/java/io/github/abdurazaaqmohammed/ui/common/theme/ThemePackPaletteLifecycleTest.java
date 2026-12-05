@@ -144,7 +144,7 @@ public class ThemePackPaletteLifecycleTest {
 
     private static int primaryAttr(ThemePackPaletteTestActivity activity) {
         return MaterialColors.getColor(activity,
-                com.google.android.material.R.attr.colorPrimary, Color.TRANSPARENT);
+                androidx.appcompat.R.attr.colorPrimary, Color.TRANSPARENT);
     }
 
     private static int ownedCount() {

@@ -194,7 +194,7 @@ public final class BottomBarButtonPickerDialog {
                 tv.setTypeface(null, Typeface.BOLD);
                 TypedValue color = new TypedValue();
                 activity.getTheme().resolveAttribute(
-                        com.google.android.material.R.attr.colorPrimary, color, true);
+                        androidx.appcompat.R.attr.colorPrimary, color, true);
                 tv.setTextColor(color.data);
                 return new HeaderHolder(tv);
             }

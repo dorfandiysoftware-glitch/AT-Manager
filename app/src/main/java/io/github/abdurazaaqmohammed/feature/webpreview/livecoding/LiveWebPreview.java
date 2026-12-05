@@ -143,7 +143,7 @@ public final class LiveWebPreview {
         highlighter.setInspectTapEnabled(active);
         inspectBtn.setSelected(active);
         int color = resolveThemeColor(active
-                ? com.google.android.material.R.attr.colorPrimary
+                ? androidx.appcompat.R.attr.colorPrimary
                 : com.google.android.material.R.attr.colorOnSurfaceVariant);
         ImageViewCompat.setImageTintList(inspectBtn, ColorStateList.valueOf(color));
     }

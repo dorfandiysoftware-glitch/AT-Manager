@@ -18,7 +18,7 @@ import androidx.annotation.Keep;
 public final class PackMaterialAttrs {
 
     @Keep public static final int COLOR_PRIMARY =
-            com.google.android.material.R.attr.colorPrimary;
+            androidx.appcompat.R.attr.colorPrimary;
     @Keep public static final int COLOR_ERROR =
             com.google.android.material.R.attr.colorError;
     @Keep public static final int COLOR_OUTLINE =
