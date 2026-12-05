@@ -542,7 +542,7 @@ public class SmaliMethodFieldListFragment extends DialogFragment {
         tv.setText(title);
         tv.setTypeface(Typeface.DEFAULT_BOLD);
         tv.setTextSize(15);
-        int primary = themeColor(com.google.android.material.R.attr.colorPrimary, 0xFF3860AF);
+        int primary = themeColor(androidx.appcompat.R.attr.colorPrimary, 0xFF3860AF);
         tv.setTextColor(primary);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);

@@ -877,7 +877,7 @@ public final class ThemeRegistry {
                     int normal = attrColor(activity,
                             com.google.android.material.R.attr.colorOnSurfaceVariant);
                     int selected = attrColor(activity,
-                            com.google.android.material.R.attr.colorPrimary);
+                            androidx.appcompat.R.attr.colorPrimary);
                     tabs.setTabTextColors(normal, selected);
                     tabs.setSelectedTabIndicatorColor(selected);
                     any = true;
@@ -967,7 +967,7 @@ public final class ThemeRegistry {
 
     private static Map<String, Integer> m3Attrs() {
         Map<String, Integer> attrs = new LinkedHashMap<>();
-        attrs.put("colorPrimary", com.google.android.material.R.attr.colorPrimary);
+        attrs.put("colorPrimary", androidx.appcompat.R.attr.colorPrimary);
         attrs.put("colorOnPrimary", com.google.android.material.R.attr.colorOnPrimary);
         attrs.put("colorPrimaryContainer", com.google.android.material.R.attr.colorPrimaryContainer);
         attrs.put("colorOnPrimaryContainer", com.google.android.material.R.attr.colorOnPrimaryContainer);
@@ -986,7 +986,7 @@ public final class ThemeRegistry {
         attrs.put("colorPrimaryInverse", com.google.android.material.R.attr.colorPrimaryInverse);
         attrs.put("colorSurfaceDim", com.google.android.material.R.attr.colorSurfaceDim);
         attrs.put("colorSurfaceBright", com.google.android.material.R.attr.colorSurfaceBright);
-        attrs.put("colorError", com.google.android.material.R.attr.colorError);
+        attrs.put("colorError", androidx.appcompat.R.attr.colorError);
         attrs.put("colorOnError", com.google.android.material.R.attr.colorOnError);
         attrs.put("colorOutline", com.google.android.material.R.attr.colorOutline);
         attrs.put("colorOutlineVariant", com.google.android.material.R.attr.colorOutlineVariant);

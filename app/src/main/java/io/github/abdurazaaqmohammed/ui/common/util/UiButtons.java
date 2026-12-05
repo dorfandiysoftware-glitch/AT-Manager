@@ -135,7 +135,7 @@ public final class UiButtons {
 
     public static void applyErrorStyle(MaterialButton button, boolean outlinedOrFilled) {
         int errorColor = MaterialColors.getColor(
-                button, com.google.android.material.R.attr.colorError, 0xFFD32F2F);
+                button, androidx.appcompat.R.attr.colorError, 0xFFD32F2F);
         button.setTextColor(errorColor);
         button.setIconTint(ColorStateList.valueOf(errorColor));
         if (outlinedOrFilled && button.getStrokeWidth() > 0) {

@@ -3485,7 +3485,7 @@ public class Arm64DisassemblerActivity extends BaseActivity {
         editorBg.setStroke(dp(1), 0x33888888);
         etEditor.setBackground(editorBg);
 
-        int activeBg = MaterialColors.getColor(toggleBar, com.google.android.material.R.attr.colorPrimary, 0xFF22C55E);
+        int activeBg = MaterialColors.getColor(toggleBar, androidx.appcompat.R.attr.colorPrimary, 0xFF22C55E);
         int activeFg = MaterialColors.getColor(toggleBar, com.google.android.material.R.attr.colorOnPrimary, 0xFFFFFFFF);
         int idleBg = MaterialColors.getColor(toggleBar, com.google.android.material.R.attr.colorSurfaceVariant, 0x22888888);
         int idleFg = MaterialColors.getColor(toggleBar, com.google.android.material.R.attr.colorOnSurfaceVariant, 0xFF888888);
@@ -4262,7 +4262,7 @@ public class Arm64DisassemblerActivity extends BaseActivity {
         MaterialButton btnDecrypt = UiButtons.create(this, "DECRYPT", UiButtons.Variant.TONAL);
         UiButtons.configureCompactPill(btnDecrypt);
 
-        int activeBg = MaterialColors.getColor(modeBar, com.google.android.material.R.attr.colorPrimary, 0xFF22C55E);
+        int activeBg = MaterialColors.getColor(modeBar, androidx.appcompat.R.attr.colorPrimary, 0xFF22C55E);
         int activeFg = MaterialColors.getColor(modeBar, com.google.android.material.R.attr.colorOnPrimary, 0xFFFFFFFF);
         int idleBg = MaterialColors.getColor(modeBar, com.google.android.material.R.attr.colorSurfaceVariant, 0x22888888);
         int idleFg = MaterialColors.getColor(modeBar, com.google.android.material.R.attr.colorOnSurfaceVariant, 0xFFAAAAAA);

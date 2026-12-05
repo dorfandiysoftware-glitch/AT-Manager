@@ -266,7 +266,7 @@ public class ProjectPreviewActivity extends BaseActivity {
             erudaBtn.setVisibility(View.VISIBLE);
             erudaBtn.setImageResource(open ? R.drawable.ic_preview_monitor_24 : R.drawable.ic_eruda_devtools_24);
             int attr = open
-                    ? com.google.android.material.R.attr.colorPrimary
+                    ? androidx.appcompat.R.attr.colorPrimary
                     : com.google.android.material.R.attr.colorOnSurface;
             int tint = MaterialColors.getColor(erudaBtn, attr, 0xFFFFFFFF);
             ImageViewCompat.setImageTintList(erudaBtn, ColorStateList.valueOf(tint));
@@ -345,7 +345,7 @@ public class ProjectPreviewActivity extends BaseActivity {
             boolean isHtml = HtmlEntryPointResolver.isHtmlFileName(rel);
             h.path.setText(rel);
 
-            int primary = MaterialColors.getColor(h.itemView, com.google.android.material.R.attr.colorPrimary, 0xFF2E7D32);
+            int primary = MaterialColors.getColor(h.itemView, androidx.appcompat.R.attr.colorPrimary, 0xFF2E7D32);
             int normal = MaterialColors.getColor(h.itemView, com.google.android.material.R.attr.colorOnSurface, 0xFF000000);
             int muted = MaterialColors.getColor(h.itemView, com.google.android.material.R.attr.colorOnSurfaceVariant, 0xFF666666);
 
